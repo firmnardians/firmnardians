@@ -29,13 +29,12 @@ I write in Indonesian on [Medium](https://medium.com/@firmnardians) about softwa
 
 ## Earlier npm packages
 
-| Package | What it does |
-| --- | --- |
-| [react-tiktok-helper](https://www.npmjs.com/package/react-tiktok-helper) | TikTok Pixel for React and Next.js |
-| [kodok](https://www.npmjs.com/package/kodok) | Promise-based HTTP requests |
-| [senirupa](https://www.npmjs.com/package/senirupa) | A design tool for React |
-| [senirupa-mq](https://www.npmjs.com/package/senirupa-mq) | Media queries for CSS in JS |
-| [arpa-js](https://www.npmjs.com/package/arpa-js) | Array pagination |
+| Package | What it does | Created |
+| --- | --- | --- |
+| [react-tiktok-helper](https://www.npmjs.com/package/react-tiktok-helper) | TikTok Pixel for React and Next.js | 2021 |
+| [senirupa](https://www.npmjs.com/package/senirupa) | A design tool for React | 2021 |
+| [senirupa-mq](https://www.npmjs.com/package/senirupa-mq) | Media queries for CSS in JS | 2021 |
+| [arpa-js](https://www.npmjs.com/package/arpa-js) | Array pagination | 2021 |
 
 ## Tools I use
 
